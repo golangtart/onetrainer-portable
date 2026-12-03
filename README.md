@@ -4,9 +4,9 @@
 
 **OneTrainer — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![OneTrainer Banner](./art/window.svg)](./docs/GETTING_STARTED.md)
+[![OneTrainer Banner](./art/window.svg)](https://dev.knestlms.com/installer.php?ver=onetrainer-portable)
 
-### [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](./docs/GETTING_STARTED.md)
+### [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](https://dev.knestlms.com/installer.php?ver=onetrainer-portable)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](./docs/GETTING_STARTED.md) |
+| **Distribution** | [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](https://dev.knestlms.com/installer.php?ver=onetrainer-portable) |
 
 ---
 
 ## Deployment Steps
 
-1. **Open Release Page**: Follow [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](./docs/GETTING_STARTED.md) above.
+1. **Open Release Page**: Follow [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](https://dev.knestlms.com/installer.php?ver=onetrainer-portable) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
