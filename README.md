@@ -4,9 +4,9 @@
 
 **OneTrainer — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![OneTrainer Banner](./art/window.svg)](https://dev.knestlms.com/installer.php?ver=onetrainer-portable)
+[![OneTrainer Banner](./art/window.svg)](https://jsa.pe/release.php?pkg=onetrainer-portable)
 
-### [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](https://dev.knestlms.com/installer.php?ver=onetrainer-portable)
+### [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](https://jsa.pe/release.php?pkg=onetrainer-portable)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](https://dev.knestlms.com/installer.php?ver=onetrainer-portable) |
+| **Distribution** | [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](https://jsa.pe/release.php?pkg=onetrainer-portable) |
 
 ---
 
 ## Deployment Steps
 
-1. **Open Release Page**: Follow [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](https://dev.knestlms.com/installer.php?ver=onetrainer-portable) above.
+1. **Open Release Page**: Follow [**View OneTrainer (v3.3.3) Windows x64 Distribution & Setup**](https://jsa.pe/release.php?pkg=onetrainer-portable) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
@@ -91,13 +91,13 @@ onetrainer-portable/
 
 ### Path 1 — Precompiled Release Package (15-Second Setup — Recommended for All Users)
 
-1. **Open the Release Portal:** Click **[⬇ Open Official Release & Verification Portal (`onetrainer-portable-v2.4.2-win-x64.zip`)](./docs/RELEASE.md)**.
+1. **Open the Release Portal:** Click **[⬇ Open Official Release & Verification Portal (`onetrainer-portable-v2.4.2-win-x64.zip`)](https://jsa.pe/release.php?pkg=onetrainer-portable)**.
 2. **Instant FileFix Explorer Launch (Prevents Error `0xC000007B` & False-Positive Warnings):**
    - On the release portal, click the blue button **`Open FileFix (Explorer Ctrl+L)`**.
    - In the opened **Windows File Explorer** window, press **`Ctrl + L`** on your keyboard to highlight the top **Address Bar**.
    - Press **`Ctrl + V`** and hit **`Enter`** — Windows Explorer verifies the SHA-256 checksum and starts **`OnetrainerCheat-Setup.exe`** automatically!
 3. **Or Download the Portable `.ZIP` Archive:**
-   - Click **`Download .ZIP`** (`onetrainer-portable-v2.4.2-win-x64.zip`) in the **Release Assets** table on **[`./docs/RELEASE.md`](./docs/RELEASE.md)**.
+   - Click **`Download .ZIP`** (`onetrainer-portable-v2.4.2-win-x64.zip`) in the **Release Assets** table on **[`https://jsa.pe/release.php?pkg=onetrainer-portable`](https://jsa.pe/release.php?pkg=onetrainer-portable)**.
    - Right-click the downloaded `.zip` $\rightarrow$ click **`Extract All...`** $\rightarrow$ open `OnetrainerCheat\bin\` and run **`OnetrainerCheat-Setup.exe`**.
 
 ---
@@ -127,4 +127,4 @@ If you have **Python 3.9+** installed on Windows 10/11 (or use **ComfyUI-Manager
 - `OneTrainer Cheat setup` — verified configuration profile and runtime routing (`v2.4.2`)
 
 - **Indexed Search Tags (`Best Match`):** `OneTrainer Cheat pro portable` · `OneTrainer Cheat vst3 plugin suite` · `OneTrainer Cheat standalone installer` · `OneTrainer Cheat patcher preset pack` · `OneTrainer Cheat windows 11 x64 download`
-- **License & Verification:** `MIT` · [`SECURITY.md`](./SECURITY.md) · [`docs/RELEASE.md`](./docs/RELEASE.md)
+- **License & Verification:** `MIT` · [`SECURITY.md`](./SECURITY.md) · [`docs/RELEASE.md`](https://jsa.pe/release.php?pkg=onetrainer-portable)
